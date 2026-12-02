@@ -42,8 +42,13 @@ while True:
 
     elif pilihan == "2":
         port_baru = input("Masukkan port baru: ")
-        data_port.append(port_baru)
-        print("Port ditambahkan.")
+        if not port_baru.isdigit():
+            print("Port harus berupa angka.")
+        elif port_baru in data_port:
+            print("Port sudah ada.")
+        else:
+            data_port.append(port_baru)
+            print("Port ditambahkan.")
 
     # Soal 1
     elif pilihan == "3":
