@@ -23,6 +23,7 @@ def muat_data(nama_berkas):
                     daftar.append(baris)
         return daftar
     except FileNotFoundError:
+        # kalau ports.txt tidak ada, program tidak error dan mulai dari data kosong
         print(nama_berkas, "tidak ada, mulai dengan data kosong.")
         return []
 
